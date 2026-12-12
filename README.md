@@ -5,7 +5,7 @@ WHOAMI
 
 - 👋 Eae, Eu me chamo Vinícius
 - 🌎 sou de Brasília - DF, Brasil
-- 🎂 tenho 21 anos
+- 🎂 tenho 22 anos
 - 📖 Conhecimentos:
   <details>
     <summary>Clique para ver os meus conhecimentos</summary>
